@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "bookUuid": "1005d8ba-1122-4395-8bad-1c8abbee2965",
+  "bookSlug": "jindan-yifu",
+  "title": "金丹遗府",
+  "sourceBookId": 1,
+  "sourceSpace": "xiao-shuo-su-cai-kong-jian",
+  "exportedAt": "2026-12-21T22:42:08+08:00",
+  "counts": {
+    "entitiesTotal": 157,
+    "byKind": {
+      "foreshadowing": 6,
+      "timeline": 1,
+      "artifact_atlas": 22,
+      "inheritance_atlas": 18,
+      "technique_atlas": 11,
+      "relationship": 1,
+      "outline": 9,
+      "map_repair_marker": 1,
+      "character": 33,
+      "plant_atlas": 12,
+      "talisman_atlas": 12,
+      "pill_atlas": 12,
+      "sect_atlas": 12,
+      "setting": 7
+    },
+    "chapters": 0,
+    "wordCount": 0,
+    "maps": 2,
+    "mapFeatures": {
+      "主世界": 43,
+      "落霞秘境": 8
+    },
+    "mapBackups": 3,
+    "bookWritingPrompts": 33,
+    "shelfGenericWritingPrompts": 29,
+    "inspirations": 0
+  },
+  "images": {
+    "referenced": 133,
+    "uniqueKeys": 133,
+    "optimized": 133,
+    "missing": [],
+    "originalBytes": 103863960,
+    "mediumBytes": 26371440,
+    "thumbBytes": 5816230,
+    "note": "仅引用清单（imageKey + ./blobs/ 相对 URL + blur data URI），图片文件本体未包含，见 README 缺失项"
+  },
+  "files": {
+    "book.json": {
+      "bytes": 2661,
+      "sha256": "abe9d3ce83ab9aae146c8306c1582a5a9a4ce777ca81141bf9c0383efdce8837"
+    },
+    "entities.json": {
+      "bytes": 401428,
+      "sha256": "66a668aed1e2205f38dc9d83236ab4a0916ed247722c22aeda30db98fe8c6ffd"
+    },
+    "maps.json": {
+      "bytes": 27662,
+      "sha256": "b57f37d8a540b15fd7bcff27a2d28d9b16c801feb799cbe5013a3e99424ce36e"
+    },
+    "images-manifest.json": {
+      "bytes": 230759,
+      "sha256": "83ec928ca79391f114bd02dd2bb6981c0082bcf83190b3db4d124d13f64ca470"
+    },
+    "writing-prompts.json": {
+      "bytes": 25573,
+      "sha256": "0df2c7f891ec5bccaa63fec2b8a5bb31e62c7053529155e313843d387ed807b8"
+    }
+  },
+  "missing": [
+    "图片文件本体（133张原图/中图/缩略图）",
+    "SVG地图元数据本体（散布2833/锚点103/素材86，仅计数）",
+    "地图相片底图与地点小图/人物小人文件（client/src/assets/*.webp 引用）",
+    "章节正文（当前空间内0章，旧19章已删）"
+  ]
+}
